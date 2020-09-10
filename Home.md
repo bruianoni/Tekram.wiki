@@ -1,1 +1,1 @@
-Welcome to the Tekram wiki!
+Bem Vindo Ao Projeto de Software Tekram!
