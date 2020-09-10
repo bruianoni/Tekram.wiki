@@ -1,0 +1,7 @@
+O Cenário de Negócio de um Marketplace, funciona disponibilizando diversos produtos de vários vendedores diferentes em um único ambiente virtual. Esses vendedores podem ser ou marcas renomadas ou usuários comuns com intenção de vender algum item próprio. 
+
+Para o modelo de Marketplace conseguir faturar, comissões serão cobradas ao vendedor em cima do valor do produto. Existem outras formas de faturamento ara um Marketplace, como: Venda de espaço para anúncios dentro do ambiente virtual, cobrança de taxa para impulsionar o produto vendido pelo vendedor entre muitos outras formas.
+
+Forças – A principal força do modelo esta na ampliação do portfólio de produtos oferecidos a baixo custo, já que não é necessário investimento em compras, estoque e etc, outra força que pode ser citada, é a grande variedades de produtos e valores que podem aparecer em apenas um ambiente virtual gerando uma competitividade saudável entre os vendedores e um grande leque de opções para os usuários.
+
+Fraquezas – O cenário exige muita divulgação para ser um software reconhecido e ganhar confiança de novos usuários, a segurança pode ser um ponto fraco grande nesse negócio porque muitos Marketplaces acabam sendo alvos de golpes recorrentemente, e é uma missão bastante complexa solucionar esse problema.
