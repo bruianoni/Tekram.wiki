@@ -1,1 +1,1 @@
-![](https://ibb.co/NTX9HpL)
+<a href="https://ibb.co/nQzR28G"><img src="https://i.ibb.co/zPGNcHM/Fluxograma-Tekram.jpg" alt="Fluxograma-Tekram" border="0"></a>
