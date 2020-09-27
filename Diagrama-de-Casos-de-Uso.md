@@ -1,1 +1,1 @@
-<a href="https://ibb.co/7CyxY4Q"><img src="https://i.ibb.co/qj1Ly5C/Diagrama-Casos-de-Uso-Tekram.png" alt="Diagrama-Casos-de-Uso-Tekram" border="0"></a>
+<a href="https://ibb.co/ZHsCtGN"><img src="https://i.ibb.co/SQTpW5J/Diagrama-Casos-de-Uso-Tekram-1.png" alt="Diagrama-Casos-de-Uso-Tekram-1" border="0"></a>
