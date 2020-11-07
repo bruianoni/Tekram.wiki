@@ -1,25 +1,18 @@
-<a href="https://ibb.co/Rct128z"><img src="https://i.ibb.co/w48TytM/Diagrama-Casos-de-Uso-Tekram-3.png" alt="Diagrama-Casos-de-Uso-Tekram-3" border="0"></a>
+<a href="https://ibb.co/fCDpnb8"><img src="https://i.ibb.co/64XP12v/Diagrama-Casos-de-Uso-Tekram-4.png" alt="Diagrama-Casos-de-Uso-Tekram-4" border="0"></a>
 
 Dicionário dos dados:
 
 Atores:
 * Comprador
 * Vendedor
-* Transportador
 
 Ações:
 1.  **Comprador**
-* Procura Produto
-* Seleciona Produto
-* Realiza Pedido
-* Paga Pedido
-* Recebe Produto
-* Acompanha Pedido
+* Realizar Compra
+* Acompanhar Pedido
+
 2. **Vendedor**
-* Anuncia_Produto
-* Envia Produto
-* Recebe Pagamento
-* Acompanha Pedido
-3. **Transportador**
-* Coleta Produto
-* Encaminha_Produto
+* Cadastrar Usuário/Loja
+* Anunciar_Produto
+* Acompanhar Pedido
+
