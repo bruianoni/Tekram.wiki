@@ -7,7 +7,7 @@ Classes:
 * Vendedor
 * Pedido
 * Produto
-* Carrinho de Compra
+* Carrinho
 
 1.  **Comprador**
 * Dados do comprador são informados
