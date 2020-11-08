@@ -12,15 +12,8 @@
 
 ### Fluxo Principal
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/G09WvWs/Screenshot-3.jpg" alt="Screenshot-3" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/V2PV4xQ/unknown.png" alt="unknown" border="0"></a>
 
+### Fluxo Alternativo
 
-
-
-
-
-
-
-Arquivo referente à especificação dos Casos de Uso:
-
-<https://drive.google.com/file/d/11p0IIdIpxwqSUP9dKhsHQcVLH4O313t6/view?usp=sharing>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/NygyfSG/Screenshot-5.jpg" alt="Screenshot-5" border="0"></a>
