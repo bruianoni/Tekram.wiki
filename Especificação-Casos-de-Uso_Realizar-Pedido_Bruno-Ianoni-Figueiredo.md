@@ -12,8 +12,18 @@
 
 ### Fluxo Principal
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/V2PV4xQ/unknown.png" alt="unknown" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/6tMBgtX/Screenshot-6.jpg" alt="Screenshot-6" border="0"></a>
 
 ### Fluxo Alternativo
 
 <a href="https://imgbb.com/"><img src="https://i.ibb.co/NygyfSG/Screenshot-5.jpg" alt="Screenshot-5" border="0"></a>
+
+### Protótipos de Telas
+
+<a href="https://ibb.co/vzmM6rx"><img src="https://i.ibb.co/f0tTzKY/Screenshot-7.jpg" alt="Screenshot-7" border="0"></a>
+
+<a href="https://ibb.co/rpRLjSL"><img src="https://i.ibb.co/B657px7/Screenshot-8.jpg" alt="Screenshot-8" border="0"></a>
+
+<a href="https://ibb.co/VVcbgNc"><img src="https://i.ibb.co/gyLQS7L/Screenshot-9.jpg" alt="Screenshot-9" border="0"></a>
+
+<a href="https://ibb.co/crTY1x0"><img src="https://i.ibb.co/x75FD3W/Screenshot-10.jpg" alt="Screenshot-10" border="0"></a>
