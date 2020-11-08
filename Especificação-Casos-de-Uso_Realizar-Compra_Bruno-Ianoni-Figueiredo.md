@@ -1,4 +1,3 @@
-**ESPECIFICAÇÃO DO CENÁRIO - REALIZAR COMPRA**
 
 **Diagrama de Casos de Uso**
 
