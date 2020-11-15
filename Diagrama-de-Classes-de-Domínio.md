@@ -1,4 +1,4 @@
-<a href="https://ibb.co/5TGtNB6"><img src="https://i.ibb.co/fMqBh42/Diagrama-de-Classes-de-Dom-nio-2.png" alt="Diagrama-de-Classes-de-Dom-nio-2" border="0"></a>
+<a href="https://ibb.co/3BKCsYd"><img src="https://i.ibb.co/m6pcBFT/Diagrama-de-Classes-de-Dominio-3.png" alt="Diagrama-de-Classes-de-Dominio-3" border="0"></a><br /><a target='_blank' href='https://pt-br.imgbb.com/'>como transformar print em link</a><br />
 
 Dicionário dos dados:
 
