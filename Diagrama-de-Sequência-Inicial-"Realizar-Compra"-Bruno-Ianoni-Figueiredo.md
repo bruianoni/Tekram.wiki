@@ -1,4 +1,4 @@
-**DIAGRAMA DE SEQUÊNCIA**
+**DIAGRAMA DE SEQUÊNCIA - _"REALIZAR COMPRA"_**
 
 <a href="https://ibb.co/HqQS0KH"><img src="https://i.ibb.co/4pxqcFV/Untitled-Document.png" alt="Untitled-Document" border="0"></a>
 
