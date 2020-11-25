@@ -9,3 +9,7 @@
 5. Sistema retorna o status do pedidos: StatusPedido(idPedido).
 6. Comprador confirma o recebimento do produto: RecebeProduto(idPedido). 
 6. Sistema envia o dinheiro ao vendedor: PagaVendedor(ValorProduto).
+
+**Diagrama de Classes de Projeto**
+
+<a href="https://ibb.co/b5M9vPx"><img src="https://i.ibb.co/4RnrS7c/Main.png" alt="Main" border="0"></a>
