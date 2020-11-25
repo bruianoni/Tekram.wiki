@@ -12,4 +12,4 @@
 
 **Diagrama de Classes de Projeto**
 
-<a href="https://ibb.co/b5M9vPx"><img src="https://i.ibb.co/4RnrS7c/Main.png" alt="Main" border="0"></a>
+<a href="https://ibb.co/xqDjQXc"><img src="https://i.ibb.co/ZzV8CGw/Main.png" alt="Main" border="0"></a>
