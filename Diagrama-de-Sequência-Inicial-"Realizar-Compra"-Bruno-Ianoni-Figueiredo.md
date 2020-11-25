@@ -1,6 +1,6 @@
 **DIAGRAMA DE SEQUÊNCIA - _"REALIZAR COMPRA"_**
 
-<a href="https://ibb.co/HqQS0KH"><img src="https://i.ibb.co/4pxqcFV/Untitled-Document.png" alt="Untitled-Document" border="0"></a>
+<a href="https://ibb.co/85Jmd8Y"><img src="https://i.ibb.co/6P2y1sX/Diagrama-Sequencia-Inicial-1.png" alt="Diagrama-Sequencia-Inicial-1" border="0"></a>
 
 Dicionário:
 1. O comprador seleciona o produto - _SelecionaProduto(idProduto, quantidade)_
