@@ -2,7 +2,7 @@
 
 **_Cique para ampliar a imagem_**
 
-<a href="https://ibb.co/MV27wGN"><img src="https://i.ibb.co/2tndVsK/Diagrama-de-Seq-encia-Completo.jpg" alt="Diagrama-de-Seq-encia-Completo" border="0"></a>
+<a href="https://ibb.co/grsP3hY"><img src="https://i.ibb.co/XWm3bMH/Diagrama-de-Seq-encia-Completo.jpg" alt="Diagrama-de-Seq-encia-Completo" border="0"></a>
 
 **DIAGRAMA DE CLASSES DE PROJETO - Realizar Compra**
 
