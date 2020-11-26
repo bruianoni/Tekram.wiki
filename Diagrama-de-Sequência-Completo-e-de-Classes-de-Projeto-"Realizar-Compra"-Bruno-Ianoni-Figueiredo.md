@@ -1,6 +1,9 @@
 **DIAGRAMA DE SEQUÊNCIA COMPLETO - Realizar Compra**
 
-<a href="https://ibb.co/ZfN0Dhp"><img src="https://i.ibb.co/p1nSF3B/Diagrama-de-Seq-encia-Completo.jpg" alt="Diagrama-de-Seq-encia-Completo" border="0"></a>
+**_Cique para ampliar a imagem_**
+
+<img src="https://i.ibb.co/2tndVsK/Diagrama-de-Seq-encia-Completo.jpg" alt="Diagrama-de-Seq-encia-Completo" border="0"></a>
+
 
 **DIAGRAMA DE CLASSES DE PROJETO - Realizar Compra**
 
