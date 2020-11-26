@@ -1,6 +1,6 @@
 **DIAGRAMA DE SEQUÊNCIA COMPLETO - Realizar Compra**
 
-**_Cique para ampliar a imagem_**
+**_Cique na imagem para amplia-la_**
 
 <a href="https://ibb.co/grsP3hY"><img src="https://i.ibb.co/XWm3bMH/Diagrama-de-Seq-encia-Completo.jpg" alt="Diagrama-de-Seq-encia-Completo" border="0"></a>
 
