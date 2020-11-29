@@ -11,7 +11,7 @@
 
 ### Fluxo Principal
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/6cKgHs3/Screenshot-16.jpg" alt="Screenshot-16" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/N1NhPyB/Screenshot-17.jpg" alt="Screenshot-17" border="0"></a>
 
 ### Fluxo Alternativo
 
