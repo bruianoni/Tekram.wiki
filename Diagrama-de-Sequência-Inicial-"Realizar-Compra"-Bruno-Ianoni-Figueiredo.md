@@ -1,6 +1,6 @@
-**DIAGRAMA DE SEQUÊNCIA - _"REALIZAR COMPRA"_**
+**DIAGRAMA DE SEQUÊNCIA INICIAL - _"REALIZAR COMPRA"_**
 
-<a href="https://ibb.co/MN7f31N"><img src="https://i.ibb.co/x56YRg5/Diagrama-Sequencia-Inicial-2.png" alt="Diagrama-Sequencia-Inicial-2" border="0"></a>
+<a href="https://ibb.co/k2rGLjL"><img src="https://i.ibb.co/ZzwfQ5Q/Diagrama-Sequencia-Inicial-5.png" alt="Diagrama-Sequencia-Inicial-5" border="0"></a>
 
 Dicionário:
 1. O comprador seleciona o produto - _SelecionaProduto(idProduto, Quantidade)_
@@ -10,5 +10,4 @@ Dicionário:
 5. O comprador fornece os dados pessoais - _ForneceDados(Nome, Email, Endereco)_
 6. O sistema solicita os a forma e os dados de pagamento - _SolicitaPagamento(FormaPagamento, DadosPagamento)_
 7. O comprador realiza o pagamento do pedido - _RealizaPagamento(FormadePagamento, DadosPagamento)_
-8. O sistema gera um número do pedido - _GeraNumeroPedido(idPedido)_
-9. O sistema atualiza o status do pedido para "Aguardando Pagamento" - _StatusPedido(idPedido)_
+8. Sistema exibe mensagem ao comprador, mostrando o número do pedido - _SistemaExibeMensagem(idPedido)_
