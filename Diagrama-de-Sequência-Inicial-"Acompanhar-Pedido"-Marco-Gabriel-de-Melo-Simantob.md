@@ -1,4 +1,6 @@
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/Zht8mY6/sequencia.jpg" alt="sequencia" border="0"></a>
+**Diagrama de Sequencia Inicial**
+
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/hDhLxfF/Screenshot-8.jpg" alt="Screenshot-8" border="0"></a>
 
 **Passo a Passo**
 
