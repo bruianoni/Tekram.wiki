@@ -8,7 +8,7 @@
 
 **Fluxo Principal**
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/RYDZHWm/Screenshot-2.jpg" alt="Screenshot-2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/bJJdgtH/Screenshot-7.jpg" alt="Screenshot-7" border="0"></a>
 
 
 **Fluxa Alternativo**
