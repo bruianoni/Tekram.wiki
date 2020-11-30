@@ -13,7 +13,7 @@
 
 **Fluxa Alternativo**
 
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/RYDZHWm/Screenshot-2.jpg" alt="Screenshot-2" border="0"></a>
+<a href="https://imgbb.com/"><img src="https://i.ibb.co/s6TLjYP/Screenshot-3.jpg" alt="Screenshot-3" border="0"></a>
 
 
 **Protótipo de Tela**
